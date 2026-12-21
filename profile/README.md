@@ -1,12 +1,13 @@
 ![NextEra](https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextera-banner.png)
 
-## NextDive
+## NextEra masaüstü asistanı
 
-**Windows için sesli masaüstü asistanı.** Kısayola basıp sorunu sesli sor. Rust ile geliştirdiğimiz NextDive, yanıtı çalıştığın ekranın boş bir alanına yazar.
+**Sorunu sesli sor. Yanıtı çalıştığın ekranda oku.**
 
-![NextDive’ın pencerenin yanında yazılı yanıt vermesini gösteren kullanım çizimi](https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextdive-overlay.png)
+Bir hata mesajına takıldığında kısayola basıp **“Burada neyi kontrol etmeliyim?”** diye sor. NextEra, paylaşmayı seçtiğin pencereyi inceleyip yanıtını masaüstünde uygun bir boşluğa yazar.
 
-- **Pencereyi paylaş.** Paylaşımı açtığında NextDive, seçtiğin pencerenin bir karesini soruna bağlam olarak kullanır.
-- **Modelini bağla.** Mikrofon akışı Gemini Live ile çalışır. Metin görevlerinde OpenAI, Gemini ve Qwen gibi sağlayıcıların desteklenen API veya CLI bağlantılarını kullanabilirsin.
+![NextEra’nın masaüstünde yazılı yanıt vermesini gösteren çizim](https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextdive-overlay.png)
 
-[NextDive deposu](https://github.com/NextEraa/NextDive) · [Kurulum rehberi](https://github.com/NextEraa/NextDive#çalıştırma) · Repo erişimi gerekli.
+NextEra, Rust ile geliştirdiğimiz bir Windows asistanı. Mikrofon akışı Gemini Live ile çalışır. Metin görevleri için OpenAI, Gemini ve Qwen gibi sağlayıcılara kendi API anahtarınla veya desteklenen CLI hesabınla bağlanabilirsin.
+
+**[NextEra’yı incele](https://github.com/NextEraa/NextEra)** · [Kurulum rehberi](https://github.com/NextEraa/NextEra#çalıştırma) · Repo erişimi gerekli.
