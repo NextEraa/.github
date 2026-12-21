@@ -1,13 +1,12 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/372058586" alt="NextEraa logosu" width="160">
-</p>
-
-# NextEraa
-
-Windows için masaüstü araçları geliştiriyoruz.
+![NextEra](https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextera-banner.png)
 
 ## NextDive
 
-NextDive, Rust ile geliştirdiğimiz bir Windows masaüstü asistanı. Mikrofonla soru sorabilirsin. İzin verdiğinde ekranı görsel bağlam olarak kullanır, yanıtını masaüstünün üstüne yazar ve ilgili alanı işaretleyebilir.
+<img align="right" width="144" src="https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextdive.png" alt="NextDive logosu">
 
-[NextDive deposu](https://github.com/NextEraa/NextDive) · Depoya erişim gerekli.
+**Windows için sesli masaüstü asistanı.** NextDive’ı Rust ile geliştiriyoruz. Kısayola basıp konuştuğunda yanıtı çalıştığın ekranın üzerinde yazılı olarak görürsün.
+
+- **Pencere paylaşımı.** Paylaşımı açtığında asistan, seçtiğin pencerenin bir karesini kullanarak sorunu yanıtlar.
+- **Model bağlantıları.** Ses akışı Gemini Live ile çalışır. Metin görevleri için OpenAI, Gemini ve Qwen gibi sağlayıcılara API anahtarı veya desteklenen CLI hesabıyla bağlanabilirsin.
+
+[NextDive deposu ve kurulum rehberi](https://github.com/NextEraa/NextDive) · GitHub erişimi gerekli.
