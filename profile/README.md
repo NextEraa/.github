@@ -2,11 +2,11 @@
 
 ## NextDive
 
-<img align="right" width="144" src="https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextdive.png" alt="NextDive logosu">
+**Windows için sesli masaüstü asistanı.** Kısayola basıp sorunu sesli sor. Rust ile geliştirdiğimiz NextDive, yanıtı çalıştığın ekranın boş bir alanına yazar.
 
-**Windows için sesli masaüstü asistanı.** NextDive’ı Rust ile geliştiriyoruz. Kısayola basıp konuştuğunda yanıtı çalıştığın ekranın üzerinde yazılı olarak görürsün.
+![NextDive’ın pencerenin yanında yazılı yanıt vermesini gösteren kullanım çizimi](https://raw.githubusercontent.com/NextEraa/.github/main/profile/assets/nextdive-overlay.png)
 
-- **Pencere paylaşımı.** Paylaşımı açtığında asistan, seçtiğin pencerenin bir karesini kullanarak sorunu yanıtlar.
-- **Model bağlantıları.** Ses akışı Gemini Live ile çalışır. Metin görevleri için OpenAI, Gemini ve Qwen gibi sağlayıcılara API anahtarı veya desteklenen CLI hesabıyla bağlanabilirsin.
+- **Pencereyi paylaş.** Paylaşımı açtığında NextDive, seçtiğin pencerenin bir karesini soruna bağlam olarak kullanır.
+- **Modelini bağla.** Mikrofon akışı Gemini Live ile çalışır. Metin görevlerinde OpenAI, Gemini ve Qwen gibi sağlayıcıların desteklenen API veya CLI bağlantılarını kullanabilirsin.
 
-[NextDive deposu ve kurulum rehberi](https://github.com/NextEraa/NextDive) · GitHub erişimi gerekli.
+[NextDive deposu](https://github.com/NextEraa/NextDive) · [Kurulum rehberi](https://github.com/NextEraa/NextDive#çalıştırma) · Repo erişimi gerekli.
